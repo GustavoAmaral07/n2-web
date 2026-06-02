@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Posts & Usuários</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <h1>Posts & Usuários</h1>
+
+  <div class="tabs">
+    <button id="tab-posts" onclick="showTab('posts')">Posts</button>
+    <button id="tab-users" onclick="showTab('users')">Usuários</button>
+  </div>
+
+  <section id="posts-section">
+    <div class="form-box">
+      <input id="post-title" type="text" placeholder="Título" />
+      <input id="post-body" type="text" placeholder="Conteúdo" />
+      <button onclick="addPost()">Adicionar</button>
+    </div>
+    <ul id="posts-list"></ul>
+  </section>
+
+  <section id="users-section">
+    <div class="form-box">
+      <input id="user-name" type="text" placeholder="Nome" />
+      <input id="user-email" type="text" placeholder="Email" />
+      <button onclick="addUser()">Adicionar</button>
+    </div>
+    <ul id="users-list"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
